@@ -139,10 +139,8 @@ Computer Science @ Penn Engineering · Wharton · AI Product Engineering · Pyth
 ### GitHub stats
 
 <p>
-  <img
-    height="180"
-    align="center"
-    src="https://github-stats-extended.vercel.app/api/top-langs?username=canduru4&layout=compact&langs_count=8"
-    alt="Can Duru Top Languages"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+    <img src="assets/languages-light.svg" alt="Languages across all repositories" width="480">
+  </picture>
 </p>
