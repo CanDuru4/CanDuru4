@@ -28,6 +28,8 @@ Computer Science @ Penn Engineering · Wharton · AI Product Engineering · Pyth
 
 - Reach me through [canduru.net](https://canduru.net)
 
+- My Penn coursework and projects live in the [canduru-upenn](https://github.com/canduru-upenn) organization.
+
 - More about my experience: [canduru.net/experience](https://canduru.net/experience)
 
 
